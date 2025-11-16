@@ -1,0 +1,14 @@
+C:\Users\bianc\OneDrive\Documentos\livro\livros\bin\Debug\net9.0\livros.exe
+C:\Users\bianc\OneDrive\Documentos\livro\livros\bin\Debug\net9.0\livros.deps.json
+C:\Users\bianc\OneDrive\Documentos\livro\livros\bin\Debug\net9.0\livros.runtimeconfig.json
+C:\Users\bianc\OneDrive\Documentos\livro\livros\bin\Debug\net9.0\livros.dll
+C:\Users\bianc\OneDrive\Documentos\livro\livros\bin\Debug\net9.0\livros.pdb
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.AssemblyInfoInputs.cache
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.AssemblyInfo.cs
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.csproj.CoreCompileInputs.cache
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.dll
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\refint\livros.dll
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.pdb
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\livros.genruntimeconfig.cache
+C:\Users\bianc\OneDrive\Documentos\livro\livros\obj\Debug\net9.0\ref\livros.dll
